@@ -1,0 +1,5 @@
+- [x] Configure TailwindCSS config and global CSS
+- [x] Create foundational UI components
+- [x] Create layout components (AppLayout, Sidebar, Header, PageContainer)
+- [x] Implement routing and placeholder pages (React Router v7)
+- [x] Verify project with `npm run build`

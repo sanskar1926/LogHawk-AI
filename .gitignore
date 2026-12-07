@@ -1,0 +1,38 @@
+# Python / Virtualenv
+__pycache__/
+.venv/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+backend/.env
+
+# Local Databases, Logs & Runtime State
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+*.log
+*.offset
+logs/
+backend/logs/
+data/logs/
+output.txt
+
+# Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+
+# Packaging / Build Artifacts
+dist/
+build/
+
+# IDE & Local Reports
+.vscode/
+LogHawk_Field_Project_Report.docx

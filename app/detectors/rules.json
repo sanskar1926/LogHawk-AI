@@ -1,0 +1,47 @@
+[
+  {
+    "id": "SQLI001",
+    "name": "SQL Injection",
+    "description": "Request path contains a SQL injection pattern.",
+    "regex": "union(?:\\s|\\+|%20)+select|['\\\"]\\s*or\\s+1\\s*=\\s*1|information_schema|sleep\\(|benchmark\\(",
+    "severity": "HIGH",
+    "confidence": 90,
+    "enabled": true
+  },
+  {
+    "id": "XSS001",
+    "name": "XSS",
+    "description": "Request path contains a cross-site scripting pattern.",
+    "regex": "<script|javascript:|onerror=|onload=",
+    "severity": "MEDIUM",
+    "confidence": 80,
+    "enabled": true
+  },
+  {
+    "id": "PATH001",
+    "name": "Path Traversal",
+    "description": "Request path contains a path traversal pattern.",
+    "regex": "\\.\\./|\\.\\\\|%2e%2e",
+    "severity": "HIGH",
+    "confidence": 85,
+    "enabled": true
+  },
+  {
+    "id": "CMDI001",
+    "name": "Command Injection",
+    "description": "Request path contains a command injection pattern.",
+    "regex": ";|&&|\\|\\||\\$\\(|`",
+    "severity": "CRITICAL",
+    "confidence": 95,
+    "enabled": true
+  },
+  {
+    "id": "SENSITIVE001",
+    "name": "Sensitive File Access",
+    "description": "Request path targets a sensitive file.",
+    "regex": "/etc/passwd|/\\.env|/id_rsa|/web\\.config",
+    "severity": "HIGH",
+    "confidence": 90,
+    "enabled": true
+  }
+]

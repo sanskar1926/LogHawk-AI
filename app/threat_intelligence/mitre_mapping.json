@@ -1,0 +1,32 @@
+{
+  "SQLI001": {
+    "technique_id": "T1190",
+    "technique_name": "Exploit Public-Facing Application",
+    "tactic": "Initial Access",
+    "reference_url": "https://attack.mitre.org/techniques/T1190/"
+  },
+  "PATH001": {
+    "technique_id": "T1006",
+    "technique_name": "Direct Volume Access",
+    "tactic": "Collection",
+    "reference_url": "https://attack.mitre.org/techniques/T1006/"
+  },
+  "CMDI001": {
+    "technique_id": "T1059",
+    "technique_name": "Command and Scripting Interpreter",
+    "tactic": "Execution",
+    "reference_url": "https://attack.mitre.org/techniques/T1059/"
+  },
+  "SENSITIVE001": {
+    "technique_id": "T1005",
+    "technique_name": "Data from Local System",
+    "tactic": "Collection",
+    "reference_url": "https://attack.mitre.org/techniques/T1005/"
+  },
+  "XSS001": {
+    "technique_id": "T1189",
+    "technique_name": "Drive-by Compromise",
+    "tactic": "Initial Access",
+    "reference_url": "https://attack.mitre.org/techniques/T1189/"
+  }
+}
