@@ -9,7 +9,7 @@
 
 **LogHawk AI** is an **offline-first, Human-in-the-Loop (HITL) AI-assisted SOC & SIEM platform** for real-time log monitoring, deterministic threat detection, MITRE ATT&CK enrichment, attacker risk scoring, and optional local LLM incident triage.
 
-Built as an independent project implementing the architecture from the research paper:
+Built independently from scratch alongside the research paper:
 > **Sanskar Shinde**, *"LLM-Assisted SIEM Alert Analysis and Incident Response"* ([LinkedIn Research Post](https://lnkd.in/p/dsF3f-3q)).
 
 ---
@@ -251,5 +251,5 @@ Planned next milestones aligned with the research paper:
 
 ## Author & License
 
-- **Author & Copyright Owner:** Sanskar Shinde
-- **License:** [MIT](LICENSE) — `Copyright (c) 2026 Sanskar Shinde`
+- **Creator & Copyright Holder:** Sanskar Shinde *(BSc in Cybersecurity & Digital Science, MAEER MIT Arts, Commerce & Science College — independently built from scratch)*
+- **License:** [MIT](LICENSE) — `Copyright (c) 2026 Sanskar Shinde` *(all rights and license held solely by the author)*
